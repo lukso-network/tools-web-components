@@ -28,13 +28,13 @@ export const progressComplete = (options: IconOptions) => {
       <g filter="url(#filter2_i_1438_17663)">
         <path
           d="M40 20C40 31.0457 31.0457 40 20 40C8.9543 40 0 31.0457 0 20C0 8.9543 8.9543 0 20 0C31.0457 0 40 8.9543 40 20ZM5 20C5 28.2843 11.7157 35 20 35C28.2843 35 35 28.2843 35 20C35 11.7157 28.2843 5 20 5C11.7157 5 5 11.7157 5 20Z"
-          fill="url(#paint0_linear_1438_17663)"
+          fill="#31B452"
         />
       </g>
       <g filter="url(#filter3_di_1438_17663)">
         <path
           d="M27 15.3381L17.4837 25.1263L14.9216 22.3296L13.6405 20.9313L13 20.2322"
-          stroke="url(#paint1_linear_1438_17663)"
+          stroke="#31B452"
           stroke-width="2"
           stroke-linecap="round"
           stroke-linejoin="round"
@@ -259,28 +259,6 @@ export const progressComplete = (options: IconOptions) => {
           result="effect2_innerShadow_1438_17663"
         />
       </filter>
-      <linearGradient
-        id="paint0_linear_1438_17663"
-        x1="31"
-        y1="24"
-        x2="-22"
-        y2="-9.5"
-        gradientUnits="userSpaceOnUse"
-      >
-        <stop stop-color="#F8DAD3" />
-        <stop offset="1" stop-color="#CC99AE" />
-      </linearGradient>
-      <linearGradient
-        id="paint1_linear_1438_17663"
-        x1="23.85"
-        y1="21.211"
-        x2="9.56459"
-        y2="8.2962"
-        gradientUnits="userSpaceOnUse"
-      >
-        <stop stop-color="#F8DAD3" />
-        <stop offset="1" stop-color="#CC99AE" />
-      </linearGradient>
       <clipPath id="clip0_1438_17663">
         <rect width="40" height="40" fill="white" />
       </clipPath>
